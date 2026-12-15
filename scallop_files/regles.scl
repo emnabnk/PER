@@ -1,0 +1,17 @@
+// ===== Faits de connaissance (textes officiels) =====
+@file("connaissances/allergene.csv", header=true)
+type allergene(nom: String)
+
+@file("connaissances/source.csv", header=true)
+type source(ingredient: String, allergene: String)
+
+// ===== Faits du produit (pour l'instant : produits de test) quand on branchera l'ocr on enlevera la ligne @file =====
+@file("tests/produits.csv", header=true)
+type contient(produit: String, ingredient: String)
+
+// ===== Regles =====
+rel affiche(p, a) = contient(p, a), allergene(a)
+rel omis(p, a) = contient(p, i), source(i, a), allergene(a), not affiche(p, a)
+
+query affiche
+query omis
