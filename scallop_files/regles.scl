@@ -1,6 +1,6 @@
 // ===== Faits de connaissance (textes officiels) =====
 @file("connaissances/allergene.csv", header=true)
-type allergene(nom: String, texte: String)
+type allergene(nom: String, mention: String, texte: String)
 
 @file("connaissances/source.csv", header=true)
 type source(ingredient: String, allergene: String)
@@ -11,8 +11,8 @@ type source(ingredient: String, allergene: String)
 type contient(produit: String, ingredient: String)
 
 // ===== Règles =====
-rel affiche(p, a) = contient(p, a), allergene(a, _)
-rel omis(p, a) = contient(p, i), source(i, a), allergene(a, _), not affiche(p, a)
+rel affiche(p, m) = contient(p, n), allergene(n, m, _)
+rel omis(p, m) = contient(p, i), source(i, a), allergene(a, m, _), not affiche(p, m)
 
 query affiche
 query omis

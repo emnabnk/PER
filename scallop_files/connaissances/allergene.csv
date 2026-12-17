@@ -1,25 +1,151 @@
-nom,texte
-alpha-isomethyl ionone,1223/2009
-amyl cinnamal,1223/2009
-amylcinnamyl alcohol,1223/2009
-anise alcohol,1223/2009
-benzyl alcohol,1223/2009
-benzyl benzoate,1223/2009
-benzyl cinnamate,1223/2009
-benzyl salicylate,1223/2009
-cinnamal,1223/2009
-cinnamyl alcohol,1223/2009
-citral,1223/2009
-citronellol,1223/2009
-coumarin,1223/2009
-eugenol,1223/2009
-evernia furfuracea extract,1223/2009
-evernia prunastri extract,1223/2009
-farnesol,1223/2009
-geraniol,1223/2009
-hexyl cinnamal,1223/2009
-hydroxycitronellal,1223/2009
-isoeugenol,1223/2009
-limonene,1223/2009
-linalool,1223/2009
-methyl 2-octynoate,1223/2009
+nom,mention,texte
+alpha-isomethyl ionone,alpha-isomethyl ionone,1223/2009
+amyl cinnamal,amyl cinnamal,1223/2009
+amylcinnamyl alcohol,amylcinnamyl alcohol,1223/2009
+anise alcohol,anise alcohol,1223/2009
+benzyl alcohol,benzyl alcohol,1223/2009
+benzyl benzoate,benzyl benzoate,1223/2009
+benzyl cinnamate,benzyl cinnamate,1223/2009
+benzyl salicylate,benzyl salicylate,1223/2009
+cinnamal,cinnamal,1223/2009
+cinnamyl alcohol,cinnamyl alcohol,1223/2009
+citral,citral,1223/2009
+citronellol,citronellol,1223/2009
+coumarin,coumarin,1223/2009
+eugenol,eugenol,1223/2009
+evernia furfuracea extract,evernia furfuracea extract,1223/2009
+evernia prunastri extract,evernia prunastri extract,1223/2009
+farnesol,farnesol,1223/2009
+geraniol,geraniol,1223/2009
+hexyl cinnamal,hexyl cinnamal,1223/2009
+hydroxycitronellal,hydroxycitronellal,1223/2009
+isoeugenol,isoeugenol,1223/2009
+limonene,limonene,1223/2009
+linalool,linalool,1223/2009
+methyl 2-octynoate,methyl 2-octynoate,1223/2009
+geranial,citral,2023/1545
+neral,citral,2023/1545
+6-methyl coumarin,6-methyl coumarin,2023/1545
+pinus mugo,pinus mugo,2023/1545
+pinus mugo leaf oil,pinus mugo,2023/1545
+pinus mugo twig leaf extract,pinus mugo,2023/1545
+pinus mugo twig oil,pinus mugo,2023/1545
+pinus pumila,pinus pumila,2023/1545
+pinus pumila needle extract,pinus pumila,2023/1545
+pinus pumila twig leaf extract,pinus pumila,2023/1545
+pinus pumila twig leaf oil,pinus pumila,2023/1545
+cedrus atlantica oil/extract,cedrus atlantica oil/extract,2023/1545
+cedrus atlantica bark extract,cedrus atlantica oil/extract,2023/1545
+cedrus atlantica bark oil,cedrus atlantica oil/extract,2023/1545
+cedrus atlantica bark water,cedrus atlantica oil/extract,2023/1545
+cedrus atlantica leaf extract,cedrus atlantica oil/extract,2023/1545
+cedrus atlantica wood extract,cedrus atlantica oil/extract,2023/1545
+cedrus atlantica wood oil,cedrus atlantica oil/extract,2023/1545
+turpentine,turpentine,2023/1545
+alpha-terpinene,alpha-terpinene,2023/1545
+terpinolene,terpinolene,2023/1545
+myroxylon pereirae oil/extract,myroxylon pereirae oil/extract,2023/1545
+myroxylon balsamum pereirae balsam extract,myroxylon pereirae oil/extract,2023/1545
+myroxylon balsamum pereirae balsam oil,myroxylon pereirae oil/extract,2023/1545
+myroxylon pereirae oil,myroxylon pereirae oil/extract,2023/1545
+myroxylon pereirae resin extract,myroxylon pereirae oil/extract,2023/1545
+myroxylon pereirae resin,myroxylon pereirae oil/extract,2023/1545
+rose ketones,rose ketones,2023/1545
+alpha-damascone,rose ketones,2023/1545
+cis-rose ketone 1,rose ketones,2023/1545
+trans-rose ketone 1,rose ketones,2023/1545
+rose ketone 4 (damascone),rose ketones,2023/1545
+rose ketone 3 (delta-damascone),rose ketones,2023/1545
+trans-rose ketone 3,rose ketones,2023/1545
+cis-rose ketone 2 (cis-beta-damascone),rose ketones,2023/1545
+trans-rose ketone 2 (trans-beta-damascone),rose ketones,2023/1545
+3-propylidenephthalide,3-propylidenephthalide,2023/1545
+lippia citriodora absolute,lippia citriodora absolute,2023/1545
+methyl salicylate,methyl salicylate,2023/1545
+acetyl cedrene,acetyl cedrene,2023/1545
+amyl salicylate,amyl salicylate,2023/1545
+anethole,anethole,2023/1545
+benzaldehyde,benzaldehyde,2023/1545
+camphor,camphor,2023/1545
+beta-caryophyllene,beta-caryophyllene,2023/1545
+carvone,carvone,2023/1545
+dimethyl phenethyl acetate,dimethyl phenethyl acetate,2023/1545
+hexadecanolactone,hexadecanolactone,2023/1545
+hexamethylindanopyran,hexamethylindanopyran,2023/1545
+linalyl acetate,linalyl acetate,2023/1545
+menthol,menthol,2023/1545
+trimethylcyclopentenyl methylisopentenol,trimethylcyclopentenyl methylisopentenol,2023/1545
+salicylaldehyde,salicylaldehyde,2023/1545
+santalol,santalol,2023/1545
+sclareol,sclareol,2023/1545
+terpineol,terpineol,2023/1545
+tetramethyl acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes,2023/1545
+trimethylbenzenepropanol,trimethylbenzenepropanol,2023/1545
+vanillin,vanillin,2023/1545
+cananga odorata oil/extract,cananga odorata oil/extract,2023/1545
+cananga odorata flower extract,cananga odorata oil/extract,2023/1545
+cananga odorata flower oil,cananga odorata oil/extract,2023/1545
+cinnamomum cassia leaf oil,cinnamomum cassia leaf oil,2023/1545
+cinnamomum zeylanicum bark oil,cinnamomum zeylanicum bark oil,2023/1545
+citrus aurantium flower oil,citrus aurantium flower oil,2023/1545
+citrus aurantium amara flower oil,citrus aurantium flower oil,2023/1545
+citrus aurantium dulcis flower oil,citrus aurantium flower oil,2023/1545
+citrus aurantium peel oil,citrus aurantium peel oil,2023/1545
+citrus aurantium amara peel oil,citrus aurantium peel oil,2023/1545
+citrus aurantium dulcis peel oil,citrus aurantium peel oil,2023/1545
+citrus sinensis peel oil,citrus aurantium peel oil,2023/1545
+citrus aurantium bergamia peel oil,citrus aurantium bergamia peel oil,2023/1545
+citrus limon peel oil,citrus limon peel oil,2023/1545
+lemongrass oil,lemongrass oil,2023/1545
+cymbopogon schoenanthus oil,lemongrass oil,2023/1545
+cymbopogon flexuosus oil,lemongrass oil,2023/1545
+cymbopogon citratus leaf oil,lemongrass oil,2023/1545
+eucalyptus globulus oil,eucalyptus globulus oil,2023/1545
+eucalyptus globulus leaf oil,eucalyptus globulus oil,2023/1545
+eucalyptus globulus leaf/twig oil,eucalyptus globulus oil,2023/1545
+eugenia caryophyllus oil,eugenia caryophyllus oil,2023/1545
+eugenia caryophyllus leaf oil,eugenia caryophyllus oil,2023/1545
+eugenia caryophyllus flower oil,eugenia caryophyllus oil,2023/1545
+eugenia caryophyllus stem oil,eugenia caryophyllus oil,2023/1545
+eugenia caryophyllus bud oil,eugenia caryophyllus oil,2023/1545
+jasmine oil/extract,jasmine oil/extract,2023/1545
+jasminum grandiflorum flower extract,jasmine oil/extract,2023/1545
+jasminum officinale oil,jasmine oil/extract,2023/1545
+jasminum officinale flower extract,jasmine oil/extract,2023/1545
+juniperus virginiana oil,juniperus virginiana oil,2023/1545
+juniperus virginiana wood oil,juniperus virginiana oil,2023/1545
+laurus nobilis leaf oil,laurus nobilis leaf oil,2023/1545
+lavandula oil/extract,lavandula oil/extract,2023/1545
+lavandula hybrida oil,lavandula oil/extract,2023/1545
+lavandula hybrida extract,lavandula oil/extract,2023/1545
+lavandula hybrida flower extract,lavandula oil/extract,2023/1545
+lavandula intermedia flower/leaf/stem extract,lavandula oil/extract,2023/1545
+lavandula intermedia flower/leaf/stem oil,lavandula oil/extract,2023/1545
+lavandula intermedia oil,lavandula oil/extract,2023/1545
+lavandula angustifolia oil,lavandula oil/extract,2023/1545
+lavandula angustifolia flower/leaf/stem extract,lavandula oil/extract,2023/1545
+mentha piperita oil,mentha piperita oil,2023/1545
+mentha viridis leaf oil,mentha viridis leaf oil,2023/1545
+narcissus extract,narcissus extract,2023/1545
+narcissus poeticus extract,narcissus extract,2023/1545
+narcissus pseudonarcissus flower extract,narcissus extract,2023/1545
+narcissus jonquilla extract,narcissus extract,2023/1545
+narcissus tazetta extract,narcissus extract,2023/1545
+pelargonium graveolens flower oil,pelargonium graveolens flower oil,2023/1545
+pogostemon cablin oil,pogostemon cablin oil,2023/1545
+rose flower oil/extract,rose flower oil/extract,2023/1545
+rosa damascena flower oil,rose flower oil/extract,2023/1545
+rosa damascena flower extract,rose flower oil/extract,2023/1545
+rosa alba flower oil,rose flower oil/extract,2023/1545
+rosa alba flower extract,rose flower oil/extract,2023/1545
+rosa canina flower oil,rose flower oil/extract,2023/1545
+rosa centifolia flower oil,rose flower oil/extract,2023/1545
+rosa centifolia flower extract,rose flower oil/extract,2023/1545
+rosa gallica flower oil,rose flower oil/extract,2023/1545
+rosa moschata flower oil,rose flower oil/extract,2023/1545
+rosa rugosa flower oil,rose flower oil/extract,2023/1545
+santalum album oil,santalum album oil,2023/1545
+eugenyl acetate,eugenyl acetate,2023/1545
+geranyl acetate,geranyl acetate,2023/1545
+isoeugenyl acetate,isoeugenyl acetate,2023/1545
+pinene,pinene,2023/1545
