@@ -1,0 +1,23 @@
+// faits de connaissance
+rel allergene = {"linalool", "limonene"}
+rel source = {
+  ("lavandula angustifolia oil", "linalool"),
+  ("citrus aurantium bergamia peel oil", "linalool")
+}
+
+// faits des produits
+rel contient = {
+  // cas 1 : deux sources de linalool
+  0.92::("gel1", "lavandula angustifolia oil"),
+  0.75::("gel1", "citrus aurantium bergamia peel oil"),
+  // cas 2 : une source, et un fragment qui ressemble à "linalool"
+  0.92::("gel2", "lavandula angustifolia oil"),
+  0.30::("gel2", "linalool")
+}
+
+// règles
+rel affiche(p, a) = contient(p, a), allergene(a)
+rel omis(p, a) = contient(p, i), source(i, a), allergene(a), not affiche(p, a)
+
+query affiche
+query omis
